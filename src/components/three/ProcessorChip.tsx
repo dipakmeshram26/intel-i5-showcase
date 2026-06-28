@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef, useMemo } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls, PerspectiveCamera } from '@react-three/drei';
 import * as THREE from 'three';
 
@@ -248,7 +248,7 @@ const ProcessorGeometry = () => {
 
   return (
     <group ref={groupRef}>
-      {processor}
+      <primitive object={processor} />
     </group>
   );
 };
@@ -427,7 +427,7 @@ const LightBeams = () => {
     }
   });
 
-  return <group ref={beamsRef}>{beams}</group>;
+  return <group ref={beamsRef}><primitive object={beams} /></group>;
 };
 
 // Floating geometric shapes (tech aesthetic)
@@ -512,7 +512,7 @@ const FloatingGeometry = () => {
     }
   });
 
-  return <group ref={shapesRef}>{shapes}</group>;
+  return <group ref={shapesRef}><primitive object={shapes} /></group>;
 };
 
 // Main Processor Scene Component
@@ -578,7 +578,7 @@ export const ProcessorScene = () => {
       {/* Spotlight for dramatic effect */}
       <spotLight
         position={[0, 5, 0]}
-        target={[0, 0, 0]}
+        target={new THREE.Vector3(0, 0, 0)}
         color="#00d4ff"
         intensity={3}
         angle={0.5}
