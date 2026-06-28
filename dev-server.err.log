@@ -1,0 +1,362 @@
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\kalil\Desktop\projects\test projext\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\kalil\Desktop\projects\test projext\intel-i5-showcase\package-lock.json
+
+
+
+<--- Last few GCs --->
+
+[33760:0000022D651D0000]     1265 ms: Scavenge 6.0 (7.2) -> 5.4 (10.0) MB, pooled: 0 MB, 2.37 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+#
+# Fatal process out of memory: Worklist::Segment::Create
+#
+----- Native stack trace -----
+
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+
+<--- Last few GCs --->
+
+[44416:000001D13198A000]     5430 ms: Scavenge 8.8 (11.6) -> 7.5 (9.6) MB, pooled: 2 MB, 1.88 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF762FA0ECD node::MultiIsolatePlatform::DisposeIsolate+5341
+ 2: 00007FF764402576 v8::base::FatalOOM+54
+ 3: 00007FF763A11AA6 v8::platform::DefaultPlatform::CurrentClockTimeMillis+375366
+
+ 4: 00007FF763A0EF53 v8::platform::DefaultPlatform::CurrentClockTimeMillis+364275
+<--- Last few GCs --->
+ 5: 00007FF763A04E2F v8::platform::DefaultPlatform::CurrentClockTimeMillis+323023
+
+ 1: 00007FF76304C36F node::OnFatalError+1343
+[13080:000002D2DC125000]     7696 ms: Scavenge 8.8 (11.6) -> 7.5 (9.6) MB, pooled: 2 MB, 1.77 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+ 6: 00007FF7639FF188 v8::platform::DefaultPlatform::CurrentClockTimeMillis+299304
+ 1: 00007FF76304C36F 
+ 2: 00007FF763C94D77 
+ 2: 00007FF763C94D77 v8::Function::NewInstance+423
+ 7: 00007FF7639FEF60 v8::platform::DefaultPlatform::CurrentClockTimeMillis+298752
+
+ 3: 00007FF763A95467 
+ 3: 00007FF76360FBD6 v8::SnapshotCreator::GetIsolate+56566
+ 8: 00007FF76447570F v8::platform::DefaultJobHandle::UpdatePriority+591
+ 4: 00007FF763A2DE8B 
+ 4: 00007FF7636D5813 v8::base::CPU::has_bmi2+18291
+FATAL ERROR: Zone Allocation failed - process out of memory
+ 9: 00007FF762F9CD8E node::GetNodeReport+90334
+ 5: 00007FF763A058DE 
+ 5: 00007FF7636D1497 v8::base::CPU::has_bmi2+1015
+----- Native stack trace -----
+10: 00007FF763CEA096 uv_thread_detach+150
+ 6: 00007FF763A97F02 
+11: 00007FF764F492B3 v8::base::UnsignedDivisionByConstant<unsigned __int64>+2904003
+
+ 6: 00007FF7636DA2EC v8::base::CPU::has_bmi2+37452
+ 7: 00007FF763A96EB7 
+ 7: 00007FF7636BC57B v8::base::CPU::family+39867
+ 1: 00007FF76304C36F node::OnFatalError+1343
+12: 00007FFABC26E957 BaseThreadInitThunk+23
+ 8: 00007FF763AA7E22 
+ 8: 00007FF76369F9C0 v8::String::Utf8Value::~Utf8Value+220416
+ 2: 00007FF763C94D77 v8::Function::NewInstance+423
+13: 00007FFABDC47C1C RtlUserThreadStart+44
+ 9: 00007FF763AA794B 
+ 9: 00007FF76369F0E2 v8::String::Utf8Value::~Utf8Value+218146
+ 3: 00007FF76360FBD6 v8::SnapshotCreator::GetIsolate+56566
+10: 00007FF764F2DAED 
+10: 00007FF76369D9D9 v8::String::Utf8Value::~Utf8Value+212249
+ 4: 00007FF763C928CE X509_STORE_set_get_issuer+765582
+11: 00007FF763A92F30 
+11: 00007FF76369DC6C v8::String::Utf8Value::~Utf8Value+212908
+ 5: 00007FF7637390B9 EC_KEY_METHOD_set_verify+204089
+12: 00007FF763AAD7BA 
+12: 00007FF76369DB4B v8::String::Utf8Value::~Utf8Value+212619
+ 6: 00007FF763741171 EC_KEY_METHOD_set_verify+237041
+13: 00007FF763AB9618 
+13: 00007FF7636748D2 v8::String::Utf8Value::~Utf8Value+44050
+ 7: 00007FF763751CB0 EC_KEY_METHOD_set_verify+305456
+14: 0000022D1FE7733A 
+ 8: 00007FF763750FD4 EC_KEY_METHOD_set_verify+302164
+14: 00007FF763AD0FBC 
+15: 00007FF763AD0F55 
+ 9: 00007FF7637577F2 EC_KEY_METHOD_set_verify+328818
+16: 00007FF7637B0C2E 
+10: 00007FF763755AC0 EC_KEY_METHOD_set_verify+321344
+17: 00007FF7637B1401 
+11: 00007FF763751DBB EC_KEY_METHOD_set_verify+305723
+18: 00007FF7638C63D8 
+12: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+19: 00007FF7638C5086 
+13: 00007FF763762E62 EC_KEY_METHOD_set_verify+375522
+20: 00007FF76384926E 
+14: 00007FF763742935 EC_KEY_METHOD_set_verify+243125
+21: 00007FF7637BF357 
+15: 00007FF76374B53B EC_KEY_METHOD_set_verify+278971
+22: 00007FF76383C16B 
+16: 00007FF76374AA3A EC_KEY_METHOD_set_verify+276154
+23: 00007FF76384606E 
+17: 00007FF76373E137 EC_KEY_METHOD_set_verify+224695
+24: 00007FF76368937F 
+18: 00007FF76373D304 EC_KEY_METHOD_set_verify+221060
+25: 00007FF763689311 
+19: 00007FF76373C5F2 EC_KEY_METHOD_set_verify+217714
+26: 00007FF763687D93 
+20: 00007FF76373C29A EC_KEY_METHOD_set_verify+216858
+27: 000001D169CB733A 
+21: 00007FF7637378C9 EC_KEY_METHOD_set_verify+197961
+22: 00007FF763C1271F X509_STORE_set_get_issuer+240863
+23: 00007FF763C15521 X509_STORE_set_get_issuer+252641
+24: 00007FF763C9E233 v8::ScriptCompiler::CompileFunction+1011
+25: 00007FF763068F83 node::GetCurrentEnvironment+20883
+26: 00007FF76306772E node::GetCurrentEnvironment+14654
+27: 000002D29FDCF64D 
+
+<--- Last few GCs --->
+
+[34312:00000246E5961000]     7502 ms: Scavenge 6.7 (8.8) -> 5.9 (8.5) MB, pooled: 0 MB, 4.76 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[34312:00000246E5961000]     7618 ms: Scavenge 6.4 (8.5) -> 6.2 (10.7) MB, pooled: 0 MB, 34.75 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+ 1: 00007FF76304C36F node::OnFatalError+1343
+ 2: 00007FF763C94D77 v8::Function::NewInstance+423
+ 3: 00007FF76360FBD6 v8::SnapshotCreator::GetIsolate+56566
+ 4: 00007FF76373567D EC_KEY_METHOD_set_verify+189181
+ 5: 00007FF76371F377 EC_KEY_METHOD_set_verify+98295
+ 6: 00007FF76374A098 EC_KEY_METHOD_set_verify+273688
+ 7: 00007FF76373E0B0 EC_KEY_METHOD_set_verify+224560
+ 8: 00007FF763756233 EC_KEY_METHOD_set_verify+323251
+ 9: 00007FF763751DBB EC_KEY_METHOD_set_verify+305723
+10: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+11: 00007FF7637517F6 EC_KEY_METHOD_set_verify+304246
+12: 00007FF763750FD4 EC_KEY_METHOD_set_verify+302164
+13: 00007FF763756954 EC_KEY_METHOD_set_verify+325076
+14: 00007FF763761D6F EC_KEY_METHOD_set_verify+371183
+15: 00007FF76374B53B EC_KEY_METHOD_set_verify+278971
+16: 00007FF763740F7A EC_KEY_METHOD_set_verify+236538
+17: 00007FF763751CB0 EC_KEY_METHOD_set_verify+305456
+18: 00007FF763750FD4 EC_KEY_METHOD_set_verify+302164
+19: 00007FF763756954 EC_KEY_METHOD_set_verify+325076
+20: 00007FF763754DDE EC_KEY_METHOD_set_verify+318046
+21: 00007FF763751DBB EC_KEY_METHOD_set_verify+305723
+22: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+23: 00007FF763756954 EC_KEY_METHOD_set_verify+325076
+24: 00007FF763761D6F EC_KEY_METHOD_set_verify+371183
+25: 00007FF76374B53B EC_KEY_METHOD_set_verify+278971
+26: 00007FF763740F7A EC_KEY_METHOD_set_verify+236538
+27: 00007FF763751CB0 EC_KEY_METHOD_set_verify+305456
+28: 00007FF763750FD4 EC_KEY_METHOD_set_verify+302164
+29: 00007FF763756954 EC_KEY_METHOD_set_verify+325076
+30: 00007FF763754DDE EC_KEY_METHOD_set_verify+318046
+31: 00007FF763751DBB EC_KEY_METHOD_set_verify+305723
+32: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+33: 00007FF763756954 EC_KEY_METHOD_set_verify+325076
+34: 00007FF763761D6F EC_KEY_METHOD_set_verify+371183
+35: 00007FF76374B53B EC_KEY_METHOD_set_verify+278971
+36: 00007FF76374AA3A EC_KEY_METHOD_set_verify+276154
+37: 00007FF76373E137 EC_KEY_METHOD_set_verify+224695
+38: 00007FF76373D304 EC_KEY_METHOD_set_verify+221060
+39: 00007FF76373C5F2 EC_KEY_METHOD_set_verify+217714
+40: 00007FF76373C29A EC_KEY_METHOD_set_verify+216858
+41: 00007FF7637378C9 EC_KEY_METHOD_set_verify+197961
+42: 00007FF763C1271F X509_STORE_set_get_issuer+240863
+43: 00007FF763C15521 X509_STORE_set_get_issuer+252641
+44: 00007FF763C9E233 v8::ScriptCompiler::CompileFunction+1011
+45: 00007FF763068F83 node::GetCurrentEnvironment+20883
+46: 00007FF76306772E node::GetCurrentEnvironment+14654
+47: 000002469FDCF64D 
+
+<--- Last few GCs --->
+
+[33988:000001FA8FAF3000]     7376 ms: Scavenge 6.7 (9.0) -> 5.9 (8.5) MB, pooled: 0 MB, 0.95 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+[33988:000001FA8FAF3000]     7386 ms: Scavenge 6.5 (8.5) -> 6.2 (11.0) MB, pooled: 0 MB, 0.92 / 0.00 ms  (average mu = 1.000, current mu = 1.000) allocation failure; 
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+ 1: 00007FF76304C36F 
+ 2: 00007FF763C94D77 
+ 3: 00007FF76360FBD6 
+ 4: 00007FF76373567D 
+ 5: 00007FF76371F377 
+ 6: 00007FF76374A098 
+ 7: 00007FF76373E0B0 
+ 8: 00007FF763756233 
+ 9: 00007FF763751DBB 
+10: 00007FF763750F8E 
+11: 00007FF7637517F6 
+12: 00007FF763750FD4 
+13: 00007FF763756954 
+14: 00007FF763761D6F 
+15: 00007FF76374B53B 
+16: 00007FF763740F7A 
+17: 00007FF763751CB0 
+18: 00007FF763750FD4 
+19: 00007FF763756954 
+20: 00007FF763754DDE 
+21: 00007FF763751DBB 
+22: 00007FF763750F8E 
+23: 00007FF763756954 
+24: 00007FF763761D6F 
+25: 00007FF76374B53B 
+26: 00007FF763740F7A 
+27: 00007FF763751CB0 
+28: 00007FF763750FD4 
+29: 00007FF763756954 
+30: 00007FF763754DDE 
+31: 00007FF763751DBB 
+32: 00007FF763750F8E 
+33: 00007FF763756954 
+34: 00007FF763761D6F 
+35: 00007FF76374B53B 
+36: 00007FF76374AA3A 
+37: 00007FF76373E137 
+38: 00007FF76373D304 
+39: 00007FF76373C5F2 
+40: 00007FF76373C29A 
+41: 00007FF7637378C9 
+42: 00007FF763C1271F 
+43: 00007FF763C15521 
+44: 00007FF763C9E233 
+45: 00007FF763068F83 
+46: 00007FF76306772E 
+47: 000001FAC7A0F64D 
+
+thread 'tokio-runtime-worker' (14824) panicked at C:\Users\runneradmin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.43.0\src\io\blocking.rs:76:46:
+OS can't spawn worker thread: The paging file is too small for this operation to complete. (os error 1455)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'tokio-runtime-worker' (20368) panicked at C:\Users\runneradmin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.43.0\src\io\blocking.rs:76:46:
+OS can't spawn worker thread: The paging file is too small for this operation to complete. (os error 1455)
+
+
+#
+# Fatal error in , line 0
+# Out of memory: HashMap::Initialize
+#
+#
+#
+#FailureMessage Object: 00000005AC9FAEA0
+----- Native stack trace -----
+
+ 1: 00007FF762FA0ECD node::MultiIsolatePlatform::DisposeIsolate+5341
+ 2: 00007FF764402B0F V8_Fatal+287
+ 3: 00007FF763C92E16 X509_STORE_set_get_issuer+766934
+ 4: 00007FF763C92502 X509_STORE_set_get_issuer+764610
+ 5: 00007FF763C92330 X509_STORE_set_get_issuer+764144
+ 6: 00007FF76371AA9F EC_KEY_METHOD_set_verify+79647
+ 7: 00007FF76373B6C6 EC_KEY_METHOD_set_verify+213830
+ 8: 00007FF763751DBB EC_KEY_METHOD_set_verify+305723
+ 9: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+10: 00007FF7637577F2 EC_KEY_METHOD_set_verify+328818
+11: 00007FF763754213 EC_KEY_METHOD_set_verify+315027
+12: 00007FF763751E08 EC_KEY_METHOD_set_verify+305800
+13: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+14: 00007FF763750C49 EC_KEY_METHOD_set_verify+301257
+15: 00007FF763759410 EC_KEY_METHOD_set_verify+336016
+16: 00007FF7637506B6 EC_KEY_METHOD_set_verify+299830
+17: 00007FF763751DBB EC_KEY_METHOD_set_verify+305723
+18: 00007FF763750F8E EC_KEY_METHOD_set_verify+302094
+19: 00007FF763762E62 EC_KEY_METHOD_set_verify+375522
+20: 00007FF763742935 EC_KEY_METHOD_set_verify+243125
+21: 00007FF76374B53B EC_KEY_METHOD_set_verify+278971
+22: 00007FF76374AA3A EC_KEY_METHOD_set_verify+276154
+23: 00007FF76373E137 EC_KEY_METHOD_set_verify+224695
+24: 00007FF76373D304 EC_KEY_METHOD_set_verify+221060
+25: 00007FF76373C5F2 EC_KEY_METHOD_set_verify+217714
+26: 00007FF76373C29A EC_KEY_METHOD_set_verify+216858
+27: 00007FF7637378C9 EC_KEY_METHOD_set_verify+197961
+28: 00007FF763C1271F X509_STORE_set_get_issuer+240863
+29: 00007FF763C15521 X509_STORE_set_get_issuer+252641
+30: 00007FF763C9E233 v8::ScriptCompiler::CompileFunction+1011
+31: 00007FF763068F83 node::GetCurrentEnvironment+20883
+32: 00007FF76306772E node::GetCurrentEnvironment+14654
+33: 000001C6C184F64D 
+
+<--- Last few GCs --->
+
+[34560:00000265FD6BB000]    17948 ms: Scavenge (interleaved) 8.8 (11.6) -> 8.1 (12.8) MB, pooled: 0 MB, 23.83 / 0.00 ms  (average mu = 1.000, current mu = 0.017) allocation failure; 
+[34560:00000265FD6BB000]    25426 ms: Scavenge (interleaved) 10.2 (13.1) -> 9.4 (13.6) MB, pooled: 0 MB, 2.33 / 0.00 ms  (average mu = 1.000, current mu = 0.017) allocation failure; 
+
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+ 1: 00007FF76304C36F node::OnFatalError+1343
+ 2: 00007FF763C94D77 v8::Function::NewInstance+423
+ 3: 00007FF76360FBD6 v8::SnapshotCreator::GetIsolate+56566
+ 4: 00007FF763439766 SSL_CTX_get_client_CA_list+10198
+ 5: 00007FF763439726 SSL_CTX_get_client_CA_list+10134
+ 6: 00007FF763439726 SSL_CTX_get_client_CA_list+10134
+ 7: 00007FF763439726 SSL_CTX_get_client_CA_list+10134
+ 8: 00007FF763439D23 SSL_CTX_get_client_CA_list+11667
+ 9: 00007FF763439AD1 SSL_CTX_get_client_CA_list+11073
+10: 00007FF763433FC4 v8::internal::OptimizingCompileInputQueue::OptimizingCompileInputQueue+196644
+11: 00007FF76343C07E SSL_CTX_get_client_CA_list+20718
+12: 00007FF76343BDF3 SSL_CTX_get_client_CA_list+20067
+13: 00007FF76349F324 SSL_CTX_get_client_CA_list+426900
+14: 00007FF76349EF57 SSL_CTX_get_client_CA_list+425927
+15: 00007FF76349DCD7 SSL_CTX_get_client_CA_list+421191
+16: 00007FF76349B1B3 SSL_CTX_get_client_CA_list+410147
+17: 00007FF76349A1E3 SSL_CTX_get_client_CA_list+406099
+18: 00007FF763499FCB SSL_CTX_get_client_CA_list+405563
+19: 00007FF763470DE8 SSL_CTX_get_client_CA_list+237144
+20: 00007FF763470932 SSL_CTX_get_client_CA_list+235938
+21: 00007FF7634728E5 SSL_CTX_get_client_CA_list+244053
+22: 00007FF763471D8E SSL_CTX_get_client_CA_list+241150
+23: 00007FF7634852F1 SSL_CTX_get_client_CA_list+320353
+24: 00007FF76345A155 SSL_CTX_get_client_CA_list+143813
+25: 00007FF763475882 SSL_CTX_get_client_CA_list+256242
+26: 00007FF763486F46 SSL_CTX_get_client_CA_list+327606
+27: 00007FF763487D47 SSL_CTX_get_client_CA_list+331191
+28: 00007FF76349C11A SSL_CTX_get_client_CA_list+414090
+29: 00007FF763470D5B SSL_CTX_get_client_CA_list+237003
+30: 00007FF7634E8EC6 SSL_CTX_get_client_CA_list+728886
+31: 00007FF7634E7BE0 SSL_CTX_get_client_CA_list+724048
+32: 00007FF7634E59DA SSL_CTX_get_client_CA_list+715338
+33: 00007FF763C089AF X509_STORE_set_get_issuer+200559
+34: 00007FF7634E74BB SSL_CTX_get_client_CA_list+722219
+35: 00007FF76447570F v8::platform::DefaultJobHandle::UpdatePriority+591
+36: 00007FF762F9CD8E node::GetNodeReport+90334
+37: 00007FF763CEA096 uv_thread_detach+150
+38: 00007FF764F492B3 v8::base::UnsignedDivisionByConstant<unsigned __int64>+2904003
+39: 00007FFABC26E957 BaseThreadInitThunk+23
+40: 00007FFABDC47C1C RtlUserThreadStart+44
+
+
+#
+# Fatal error in , line 0
+# Out of memory: HashMap::Initialize
+#
+#
+#
+#FailureMessage Object: 000000B8D7BFAF50
+----- Native stack trace -----
+
+ 1: 00007FF762FA0ECD 
+ 2: 00007FF764402B0F 
+ 3: 00007FF763C92E16 
+ 4: 00007FF763C92502 
+ 5: 00007FF763C92330 
+ 6: 00007FF76371AA9F 
+ 7: 00007FF763762BFB 
+ 8: 00007FF763742935 
+ 9: 00007FF76374B53B 
+10: 00007FF76374AA3A 
+11: 00007FF76373E137 
+12: 00007FF76373D304 
+13: 00007FF76373C5F2 
+14: 00007FF76373C29A 
+15: 00007FF7637378C9 
+16: 00007FF763C1271F 
+17: 00007FF763C15521 
+18: 00007FF763C9E233 
+19: 00007FF763068F83 
+20: 00007FF76306772E 
+21: 000001C76E3CF64D 

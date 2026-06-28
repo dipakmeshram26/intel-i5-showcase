@@ -1,0 +1,18 @@
+
+> intel-i5-showcase@0.1.0 dev
+> next dev --hostname 127.0.0.1
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 862ms
+Creating turbopack project {
+  dir: 'C:\\Users\\kalil\\Desktop\\projects\\test projext\\intel-i5-showcase',
+  testMode: true
+}
+
+○ Compiling / ...
+✓ Finished writing to filesystem cache in 12.3s
+✓ Finished writing to filesystem cache in 10.3s
+✓ Finished writing to filesystem cache in 2.3min
+✓ Finished writing to filesystem cache in 48s
