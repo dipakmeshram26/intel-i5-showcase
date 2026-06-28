@@ -421,8 +421,10 @@ const LightBeams = () => {
       beamsRef.current.children.forEach((beam, i) => {
         const scale = 0.5 + Math.sin(timeRef.current * 2 + i) * 0.3;
         beam.scale.y = scale;
-        const mat = beam.material as THREE.MeshBasicMaterial;
-        mat.opacity = 0.02 + Math.sin(timeRef.current * 3 + i) * 0.01;
+        if (beam instanceof THREE.Mesh) {
+          const mat = beam.material as THREE.MeshBasicMaterial;
+          mat.opacity = 0.02 + Math.sin(timeRef.current * 3 + i) * 0.01;
+        }
       });
     }
   });
@@ -517,6 +519,14 @@ const FloatingGeometry = () => {
 
 // Main Processor Scene Component
 export const ProcessorScene = () => {
+  const spotLightTarget = useRef<THREE.Object3D>(null);
+  
+  useMemo(() => {
+    if (spotLightTarget.current) {
+      spotLightTarget.current.position.set(0, 0, 0);
+    }
+  }, []);
+
   return (
     <Canvas
       camera={{ position: [0, 0.5, 5], fov: 45 }}
@@ -578,7 +588,7 @@ export const ProcessorScene = () => {
       {/* Spotlight for dramatic effect */}
       <spotLight
         position={[0, 5, 0]}
-        target={new THREE.Vector3(0, 0, 0)}
+        target={spotLightTarget.current}
         color="#00d4ff"
         intensity={3}
         angle={0.5}
